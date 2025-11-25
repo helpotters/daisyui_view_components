@@ -1,0 +1,51 @@
+#!/usr/bin/env ruby
+# bin/install_view_components
+
+require "fileutils"
+
+ROOT = File.expand_path("..", __dir__)
+def run(cmd)
+  puts "→ #{cmd}"
+  system(cmd)
+end
+
+puts "Installing ViewComponent, DaisyUI Badge, and relevant dependencies…"
+
+# Ensure directories
+FileUtils.mkdir_p("#{ROOT}/app/components/daisyui_view_components")
+FileUtils.mkdir_p("#{ROOT}/app/javascript/daisyui_view_components/controllers")
+
+# Add gems
+run "bundle add view_component"
+run "bundle add view_component-contrib"
+run "bundle add dry-initializer"
+run "bundle add rspec-rails"
+
+# JS / Frontend setup
+run "yarn add tailwindcss daisyui @hotwired/stimulus"
+
+# Tailwind & DaisyUI config
+File.write("#{ROOT}/tailwind.config.js", <<~JS)
+  /** @type {import('tailwindcss').Config} */
+  module.exports = {
+    content: [
+      "./app/components/**/*.{html,erb,rb}",
+      "./app/javascript/**/*.{js,jsx}"
+    ],
+    theme: { extend: {} },
+    plugins: [require("daisyui")],
+    daisyui: { themes: true },
+  }
+JS
+
+File.write("#{ROOT}/postcss.config.js", <<~JS)
+  module.exports = {
+    plugins: {
+      tailwindcss: {},
+      autoprefixer: {},
+    }
+  }
+JS
+
+puts "Copied tailwind.config.js and postcss.config.js."
+puts "Done!"
