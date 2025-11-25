@@ -1,0 +1,25 @@
+<div role="alert" class="<%= alert_classes %>">
+  <% if render_icon %>
+    <%= raw render_icon %>
+  <% end %>
+  
+  <% if title || description %>
+    <div>
+      <% if title %>
+        <h3 class="font-bold"><%= title %></h3>
+      <% end %>
+      <% if description %>
+        <div class="text-xs"><%= description %></div>
+      <% end %>
+    </div>
+  <% elsif message %>
+    <span><%= message %></span>
+  <% end %>
+  
+  <% if actions %>
+    <div>
+      <%= actions %>
+    </div>
+  <% end %>
+</div>
+

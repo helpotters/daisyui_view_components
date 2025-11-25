@@ -1,0 +1,11 @@
+<% items.each_with_index do |item, index| %>
+  <details class="<%= details_classes %>" name="<%= name %>"<%= " open" if item_open?(index) %>>
+    <summary class="collapse-title font-semibold<%= " collapse-#{icon}" if icon %>">
+      <%= item_title(item) %>
+    </summary>
+    <div class="collapse-content text-sm">
+      <%= item_content(item) %>
+    </div>
+  </details>
+<% end %>
+
