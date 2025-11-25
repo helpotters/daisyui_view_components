@@ -66,9 +66,21 @@ module DaisyuiViewComponents
 
           def render_icon
             return nil if icon == false
-            return icon if icon.is_a?(String) && !icon.empty?
+            if icon.is_a?(String) && !icon.empty?
+              return sanitize_svg(icon)
+            end
             return default_icon if icon == true || (icon.nil? && color)
             nil
+          end
+
+          def sanitize_svg(svg_string)
+            # Sanitize SVG to prevent XSS while allowing valid SVG elements
+            # Rails sanitize helper with SVG-specific tags and attributes
+            helpers.sanitize(
+              svg_string,
+              tags: %w[svg path circle rect line polyline polygon ellipse defs g use symbol mask marker clipPath pattern linearGradient radialGradient stop text tspan textPath],
+              attributes: %w[xmlns viewBox fill stroke stroke-width stroke-linecap stroke-linejoin d cx cy r x y width height x1 y1 x2 y2 points class id transform]
+            )
           end
         end
       end

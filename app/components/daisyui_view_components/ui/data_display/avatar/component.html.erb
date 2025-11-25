@@ -1,0 +1,10 @@
+<div class="<%= avatar_classes %>">
+  <div class="<%= inner_classes %>">
+    <% if placeholder? %>
+      <span class="<%= placeholder_text_size %>"><%= placeholder_text %></span>
+    <% else %>
+      <img src="<%= src %>"<% if alt %> alt="<%= alt %>"<% end %> />
+    <% end %>
+  </div>
+</div>
+
