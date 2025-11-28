@@ -1,0 +1,32 @@
+<div class="<%= fab_classes %>">
+  <%# Main trigger button - uses div with tabindex for Safari compatibility %>
+  <div tabindex="0" role="button" class="<%= trigger_button_classes %>">
+    <% if trigger? %>
+      <%= trigger %>
+    <% elsif trigger_text.present? %>
+      <%= trigger_text %>
+    <% else %>
+      +
+    <% end %>
+  </div>
+
+  <%# Close button (optional) %>
+  <% if close_button? %>
+    <div class="fab-close">
+      <%= close_button %>
+    </div>
+  <% end %>
+
+  <%# Main action button (optional, replaces trigger when open) %>
+  <% if main_action? %>
+    <div class="fab-main-action">
+      <%= main_action %>
+    </div>
+  <% end %>
+
+  <%# Speed dial action buttons %>
+  <% actions.each do |action| %>
+    <%= action %>
+  <% end %>
+</div>
+
