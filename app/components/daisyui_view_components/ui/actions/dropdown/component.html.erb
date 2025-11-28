@@ -1,0 +1,32 @@
+<% if details_method? %>
+  <details class="<%= dropdown_classes %>">
+    <summary class="<%= button_class %>">
+      <% if trigger? %>
+        <%= trigger %>
+      <% else %>
+        <%= button_text %>
+      <% end %>
+    </summary>
+    <% if dropdown_content? %>
+      <%= dropdown_content %>
+    <% end %>
+  </details>
+<% else %>
+  <div class="<%= dropdown_classes %>">
+    <% if trigger? %>
+      <div tabindex="0" role="button" class="<%= button_class %>">
+        <%= trigger %>
+      </div>
+    <% else %>
+      <div tabindex="0" role="button" class="<%= button_class %>">
+        <%= button_text %>
+      </div>
+    <% end %>
+    <% if dropdown_content? %>
+      <div tabindex="0" class="<%= dropdown_content_classes %>">
+        <%= dropdown_content %>
+      </div>
+    <% end %>
+  </div>
+<% end %>
+
