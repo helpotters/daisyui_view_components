@@ -1,0 +1,10 @@
+<div class="flex gap-4 flex-wrap">
+  <% %i[primary secondary accent neutral info success warning error].each do |color| %>
+    <%= render DaisyuiViewComponents::Ui::DataDisplay::Badge::Component.new(
+      text: color.to_s.capitalize,
+      color: color
+    ) %>
+  <% end %>
+</div>
+
+

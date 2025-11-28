@@ -1,0 +1,14 @@
+source "https://rubygems.org"
+
+gem "rails", ">= 8.1.1"
+gem "puma"
+gem "sqlite3"
+gem "lookbook"
+gem "view_component", "~> 4.1"
+gem "view_component-contrib", "~> 0.2.5"
+gem "dry-initializer", "~> 3.2"
+
+# Mount the engine from the parent directory
+gem "daisyui_view_components", path: "../.."
+
+

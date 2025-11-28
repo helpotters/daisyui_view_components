@@ -1,0 +1,9 @@
+<div class="flex gap-4 items-center">
+  <% %w[xs sm md lg xl].each do |size| %>
+    <%= render DaisyuiViewComponents::Ui::DataDisplay::Badge::Component.new(
+      text: size.capitalize,
+      size: size
+    ) %>
+  <% end %>
+</div>
+

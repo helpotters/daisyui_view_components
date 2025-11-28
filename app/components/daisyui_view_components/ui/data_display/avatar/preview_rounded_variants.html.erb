@@ -1,0 +1,13 @@
+<div class="flex gap-4 items-center">
+  <% ["rounded", "rounded-xl", "rounded-full"].each do |rounded_style| %>
+    <div>
+      <%= render DaisyuiViewComponents::Ui::DataDisplay::Avatar::Component.new(
+        src: "https://img.daisyui.com/images/profile/demo/[email protected]",
+        size: 24,
+        rounded: rounded_style
+      ) %>
+      <p class="text-xs mt-2 text-center"><%= rounded_style %></p>
+    </div>
+  <% end %>
+</div>
+

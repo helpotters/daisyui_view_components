@@ -7,7 +7,7 @@ module DaisyuiViewComponents
         class Component < ApplicationComponent
           option :items, default: proc { [] }
           option :name, default: proc { "accordion-#{SecureRandom.hex(4)}" }
-          option :open_index, default: proc { 0 }
+          option :open_index, default: proc { 0 }, type: proc { |v| (v.to_i >= 0 ? v.to_i : 0) rescue 0 }
           option :icon, default: proc { nil }, type: proc { |v| v.is_a?(Symbol) ? v : nil }
           option :css_classes, default: proc { "" }
 

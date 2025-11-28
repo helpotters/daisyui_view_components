@@ -1,0 +1,12 @@
+<div class="flex gap-4 items-center">
+  <% [8, 12, 16, 20, 24, 32].each do |size| %>
+    <div>
+      <%= render DaisyuiViewComponents::Ui::DataDisplay::Avatar::Component.new(
+        placeholder: "D",
+        size: size
+      ) %>
+      <p class="text-xs mt-2 text-center">w-<%= size %></p>
+    </div>
+  <% end %>
+</div>
+

@@ -21,6 +21,33 @@ Or install it yourself as:
 $ gem install daisyui_view_components
 ```
 
+## Previewing Components
+
+To visually review the components in this engine, you can use the included dummy app with Lookbook:
+
+1. Install dependencies for the dummy app:
+   ```bash
+   cd test/dummy
+   bundle install
+   ```
+
+2. Start the preview server:
+   ```bash
+   bundle exec rails server
+   ```
+
+   Or use the convenience script from the project root:
+   ```bash
+   ./bin/preview
+   ```
+
+3. Open your browser and navigate to:
+   ```
+   http://localhost:3000/daisyui/lookbook
+   ```
+
+This will show you all the component previews in an interactive Lookbook interface.
+
 ## Contributing
 Contribution directions go here.
 

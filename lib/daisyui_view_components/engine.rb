@@ -18,5 +18,13 @@ module DaisyuiViewComponents
       # make the engine's JS available in host app asset pipeline
       app.config.assets.paths << root.join("app", "javascript").to_s
     end
+
+    # Configure Lookbook
+    initializer "daisyui_view_components.lookbook" do |app|
+      if defined?(Lookbook)
+        # Add preview paths
+        Lookbook.config.preview_paths << root.join("app", "components")
+      end
+    end
   end
 end

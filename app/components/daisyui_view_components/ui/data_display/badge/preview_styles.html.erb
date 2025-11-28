@@ -1,0 +1,11 @@
+<div class="flex gap-4 flex-wrap">
+  <% %i[outline dash soft ghost].each do |style| %>
+    <%= render DaisyuiViewComponents::Ui::DataDisplay::Badge::Component.new(
+      text: style.to_s.capitalize,
+      color: :primary,
+      style: style
+    ) %>
+  <% end %>
+</div>
+
+

@@ -20,3 +20,4 @@ gem "view_component-contrib", "~> 0.2.5"
 gem "dry-initializer", "~> 3.2"
 
 gem "rspec-rails", "~> 8.0"
+gem "lookbook"
