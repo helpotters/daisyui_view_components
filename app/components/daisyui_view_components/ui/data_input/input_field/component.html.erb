@@ -1,0 +1,8 @@
+<% if wrapper_mode? %>
+  <label class="<%= input_classes %>">
+    <%= content %>
+  </label>
+<% else %>
+  <%= tag.input(**input_attributes) %>
+<% end %>
+
