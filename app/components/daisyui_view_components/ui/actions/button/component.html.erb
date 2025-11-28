@@ -1,0 +1,15 @@
+<% if tag == :input %>
+  <%= tag :input, button_attributes %>
+<% else %>
+  <%= content_tag tag, button_attributes do %>
+    <% if render_icon && icon_position == :start %>
+      <%= raw render_icon %>
+    <% end %>
+    <%= text %>
+    <%= content %>
+    <% if render_icon && icon_position == :end %>
+      <%= raw render_icon %>
+    <% end %>
+  <% end %>
+<% end %>
+

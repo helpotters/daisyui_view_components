@@ -3,3 +3,7 @@
 /log/*.log
 /pkg/
 /tmp/
+
+# Ignore logs and temp files in subdirectories (e.g., test/dummy/)
+**/log/*.log
+**/tmp/
