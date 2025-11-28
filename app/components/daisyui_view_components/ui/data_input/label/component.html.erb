@@ -1,0 +1,11 @@
+<% if floating_mode? %>
+  <label class="<%= floating_label_classes %>">
+    <span><%= text %></span>
+    <% if content.present? %>
+      <%= content %>
+    <% end %>
+  </label>
+<% else %>
+  <span class="<%= label_span_classes %>"><%= label_text %></span>
+<% end %>
+
