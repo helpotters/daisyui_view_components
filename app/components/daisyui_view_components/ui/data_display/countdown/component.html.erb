@@ -1,0 +1,29 @@
+<% if boxed && clock_mode? %>
+<div class="<%= boxed_container_classes %>">
+  <% segments.each do |segment| %>
+    <div class="<%= box_classes %>">
+      <span class="<%= boxed_countdown_classes %>">
+        <span style="<%= value_style(segment[:value]) %>" aria-live="polite" aria-label="<%= segment[:value] %>"><%= segment[:value] %></span>
+      </span>
+      <%= segment[:label] %>
+    </div>
+  <% end %>
+</div>
+<% elsif clock_mode? %>
+<span class="<%= countdown_classes %>">
+  <% segments.each_with_index do |segment, index| %>
+    <% if index > 0 && separator.present? %>
+      <%= separator %>
+    <% end %>
+    <span style="<%= value_style(segment[:value], force_digits: separator.present? && index > 0 ? 2 : nil) %>" aria-live="polite" aria-label="<%= segment[:value] %>"><%= segment[:value] %></span>
+    <% if show_labels && separator.blank? %>
+      <%= segment[:suffix] %>
+    <% end %>
+  <% end %>
+</span>
+<% else %>
+<span class="<%= countdown_classes %>">
+  <span style="<%= value_style(value || 0) %>" aria-live="polite" aria-label="<%= value || 0 %>"><%= value || 0 %></span>
+</span>
+<% end %>
+
