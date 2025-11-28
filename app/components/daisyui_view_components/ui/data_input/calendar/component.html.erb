@@ -1,0 +1,21 @@
+<% if picker %>
+  <%# Date picker dropdown mode %>
+  <button <%= tag.attributes(picker_button_attributes) %>>
+    <%= picker_display_text %>
+  </button>
+  <div <%= tag.attributes(popover_attributes) %>>
+    <calendar-date <%= calendar_attributes_string %> onchange="<%= picker_onchange_handler %>">
+      <%= previous_arrow_svg %>
+      <%= next_arrow_svg %>
+      <%= calendar_months_markup %>
+    </calendar-date>
+  </div>
+<% else %>
+  <%# Inline calendar mode %>
+  <calendar-date <%= calendar_attributes_string %>>
+    <%= previous_arrow_svg %>
+    <%= next_arrow_svg %>
+    <%= calendar_months_markup %>
+  </calendar-date>
+<% end %>
+
