@@ -1,0 +1,19 @@
+<div class="<%= hero_classes %>"<%= " style=\"#{hero_style}\"" if hero_style %>>
+  <% if should_show_overlay? && !overlay? %>
+    <div class="hero-overlay"></div>
+  <% elsif overlay? %>
+    <%= overlay %>
+  <% end %>
+  <div class="<%= hero_content_classes %>">
+    <% if figure? && reverse %>
+      <%= hero_content %>
+      <%= figure %>
+    <% elsif figure? %>
+      <%= figure %>
+      <%= hero_content %>
+    <% else %>
+      <%= hero_content %>
+    <% end %>
+  </div>
+</div>
+
