@@ -1,0 +1,7 @@
+<%= content_tag(computed_tag, **item_attributes) do %>
+  <%= content %>
+  <% if label.present? %>
+    <span class="dock-label"><%= label %></span>
+  <% end %>
+<% end %>
+
