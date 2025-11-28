@@ -1,0 +1,7 @@
+<nav<%= " class=\"#{nav_classes}\"" if nav_classes.present? %>>
+  <% if title.present? %>
+    <h6 class="footer-title"><%= title %></h6>
+  <% end %>
+  <%= content %>
+</nav>
+

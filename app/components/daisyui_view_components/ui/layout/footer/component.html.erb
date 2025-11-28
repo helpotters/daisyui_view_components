@@ -1,0 +1,11 @@
+<footer class="<%= footer_classes %>">
+  <% if aside? %>
+    <aside>
+      <%= aside %>
+    </aside>
+  <% end %>
+  <% columns.each do |column| %>
+    <%= column %>
+  <% end %>
+</footer>
+
