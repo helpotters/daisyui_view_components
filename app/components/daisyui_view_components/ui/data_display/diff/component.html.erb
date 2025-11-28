@@ -1,0 +1,22 @@
+<figure class="<%= diff_classes %>" tabindex="0">
+  <% if has_item_1? %>
+    <div class="diff-item-1" role="img" tabindex="0">
+      <% if item_1? %>
+        <%= item_1 %>
+      <% elsif render_image_1? %>
+        <img alt="<%= computed_alt_1 %>" src="<%= image_1_src %>" />
+      <% end %>
+    </div>
+  <% end %>
+  <% if has_item_2? %>
+    <div class="diff-item-2" role="img">
+      <% if item_2? %>
+        <%= item_2 %>
+      <% elsif render_image_2? %>
+        <img alt="<%= computed_alt_2 %>" src="<%= image_2_src %>" />
+      <% end %>
+    </div>
+  <% end %>
+  <div class="diff-resizer"></div>
+</figure>
+
