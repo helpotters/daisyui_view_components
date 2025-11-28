@@ -1,0 +1,40 @@
+<% if full_width && with_navigation %>
+  <%# Full-width carousel with navigation buttons %>
+  <div class="<%= carousel_classes %>">
+    <% items.each_with_index do |item, index| %>
+      <div id="<%= slide_id(index) %>" class="carousel-item relative w-full <%= item.css_classes %> <%= item_css_classes %>">
+        <%= item %>
+        <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+          <a href="#<%= slide_id(prev_index(index)) %>" class="btn btn-circle">❮</a>
+          <a href="#<%= slide_id(next_index(index)) %>" class="btn btn-circle">❯</a>
+        </div>
+      </div>
+    <% end %>
+  </div>
+<% elsif full_width && with_indicators %>
+  <%# Full-width carousel with indicators %>
+  <div class="w-full">
+    <div class="<%= carousel_classes %>">
+      <% items.each_with_index do |item, index| %>
+        <div id="<%= slide_id(index) %>" class="carousel-item w-full <%= item.css_classes %> <%= item_css_classes %>">
+          <%= item %>
+        </div>
+      <% end %>
+    </div>
+    <div class="flex w-full justify-center gap-2 py-2">
+      <% items.each_with_index do |_item, index| %>
+        <a href="#<%= slide_id(index) %>" class="btn btn-xs"><%= index + 1 %></a>
+      <% end %>
+    </div>
+  </div>
+<% else %>
+  <%# Standard carousel %>
+  <div class="<%= carousel_classes %>">
+    <% items.each_with_index do |item, index| %>
+      <div<% if item.id %> id="<%= item.id %>"<% end %> class="carousel-item <%= item.css_classes %> <%= item_css_classes %>">
+        <%= item %>
+      </div>
+    <% end %>
+  </div>
+<% end %>
+
