@@ -1,0 +1,20 @@
+<li>
+  <% if uses_details? %>
+    <details<%= " open" if details_open %>>
+      <summary class="<%= item_classes %>">
+        <%= summary %>
+      </summary>
+      <%= submenu %>
+    </details>
+  <% elsif has_submenu? %>
+    <a class="<%= item_classes %> menu-dropdown-toggle">
+      <%= content %>
+    </a>
+    <%= submenu %>
+  <% else %>
+    <a href="<%= href || '#' %>" class="<%= item_classes %>">
+      <%= content %>
+    </a>
+  <% end %>
+</li>
+
