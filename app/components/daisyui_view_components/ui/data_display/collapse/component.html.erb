@@ -1,0 +1,47 @@
+<% if details? %>
+<details class="<%= collapse_classes %>"<% if checked %> open<% end %>>
+  <% if render_title? %>
+    <summary class="<%= title_element_classes %>">
+      <% if title_content? %>
+        <%= title_content %>
+      <% else %>
+        <%= title %>
+      <% end %>
+    </summary>
+  <% end %>
+  <% if render_content? %>
+    <div class="<%= content_element_classes %>">
+      <% if collapse_content? %>
+        <%= collapse_content %>
+      <% else %>
+        <%= content %>
+      <% end %>
+    </div>
+  <% end %>
+</details>
+<% else %>
+<div<% if focus? %> tabindex="0"<% end %> class="<%= collapse_classes %>">
+  <% if checkbox? %>
+    <input type="<%= name ? 'radio' : 'checkbox' %>"<% if name %> name="<%= name %>"<% end %><% if checked %> checked="checked"<% end %> />
+  <% end %>
+  <% if render_title? %>
+    <div class="<%= title_element_classes %>">
+      <% if title_content? %>
+        <%= title_content %>
+      <% else %>
+        <%= title %>
+      <% end %>
+    </div>
+  <% end %>
+  <% if render_content? %>
+    <div class="<%= content_element_classes %>">
+      <% if collapse_content? %>
+        <%= collapse_content %>
+      <% else %>
+        <%= content %>
+      <% end %>
+    </div>
+  <% end %>
+</div>
+<% end %>
+
