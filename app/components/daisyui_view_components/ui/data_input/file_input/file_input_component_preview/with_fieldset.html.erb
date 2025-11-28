@@ -1,0 +1,12 @@
+<%= render DaisyuiViewComponents::Ui::DataInput::Fieldset::Component.new(
+  legend: "Pick a file",
+  bordered: true,
+  width: "w-xs"
+) do %>
+  <%= render DaisyuiViewComponents::Ui::DataInput::FileInput::Component.new(
+    name: "document",
+    accept: ".pdf,.doc,.docx"
+  ) %>
+  <label class="label">Max size 2MB</label>
+<% end %>
+
