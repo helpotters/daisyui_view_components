@@ -1,0 +1,26 @@
+<div class="<%= breadcrumbs_classes %>">
+  <ul>
+    <% items.each_with_index do |item, index| %>
+      <li>
+        <% if item_href(item) && !last_item?(index) %>
+          <a href="<%= item_href(item) %>">
+            <% if item_icon(item) %>
+              <%= raw item_icon(item) %>
+            <% end %>
+            <%= item_label(item) %>
+          </a>
+        <% else %>
+          <% if item_icon(item) %>
+            <span class="inline-flex items-center gap-2">
+              <%= raw item_icon(item) %>
+              <%= item_label(item) %>
+            </span>
+          <% else %>
+            <%= item_label(item) %>
+          <% end %>
+        <% end %>
+      </li>
+    <% end %>
+  </ul>
+</div>
+

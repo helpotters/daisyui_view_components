@@ -1465,3 +1465,167 @@ Completed 200 OK in 4ms (Views: 1.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached
 Completed 200 OK in 21ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/daisyui/lookbook/inspect/daisyui_view_components/ui/feedback/alert/alert/info" for 127.0.0.1 at 2025-11-28 00:25:43 -0800
+Processing by Lookbook::InspectorController#show as HTML
+  Parameters: {"path" => "daisyui_view_components/ui/feedback/alert/alert/info"}
+Processing by ViewComponentsController#render_scenario_to_string as HTML
+  Parameters: {"path" => "daisyui_view_components/ui/feedback/alert/alert/info"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 7.1ms | GC: 1.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 30ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+  Rendering layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_preview.html.erb (Duration: 13.2ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_output.html.erb (Duration: 7.1ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_source.html.erb (Duration: 6.2ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_notes.html.erb (Duration: 10.5ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_params.html.erb (Duration: 1.8ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application (Duration: 208.7ms | GC: 2.2ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/partials/_user_styles.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/skeleton.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/skeleton.html.erb (Duration: 4.9ms | GC: 0.0ms)
+  Rendered layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb (Duration: 455.4ms | GC: 27.5ms)
+Completed 200 OK in 511ms (Views: 458.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 30.6ms)
+
+
+Started GET "/lookbook-assets/css/lookbook.css?v=2.3.13" for 127.0.0.1 at 2025-11-28 00:25:44 -0800
+Started GET "/lookbook-assets/css/themes/indigo.css?v=2.3.13" for 127.0.0.1 at 2025-11-28 00:25:44 -0800
+Started GET "/lookbook-assets/js/index.js?v=2.3.13" for 127.0.0.1 at 2025-11-28 00:25:44 -0800
+Started GET "/lookbook-assets/js/lookbook.js?v=2.3.13" for 127.0.0.1 at 2025-11-28 00:25:44 -0800
+Started GET "/lookbook-assets/img/lucide-sprite.svg" for 127.0.0.1 at 2025-11-28 00:25:44 -0800
+Started GET "/daisyui/lookbook/preview/daisyui_view_components/ui/feedback/alert/alert/info?_display=%257B%257D&lookbook_timestamp=2025-11-28+00%3A25%3A44+-0800" for 127.0.0.1 at 2025-11-28 00:25:45 -0800
+Processing by Lookbook::PreviewsController#show as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:44 -0800", "path" => "daisyui_view_components/ui/feedback/alert/alert/info"}
+Processing by ViewComponentsController#render_scenario_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:44 -0800", "path" => "daisyui_view_components/ui/feedback/alert/alert/info"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 3.7ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 9ms (Views: 1.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Processing by ViewComponentsController#render_in_layout_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:44 -0800", "path" => "daisyui_view_components/ui/feedback/alert/alert/info"}
+  Rendering layout layouts/component_preview.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview (Duration: 1.7ms | GC: 0.0ms)
+  Rendered layout layouts/component_preview.html.erb (Duration: 3.7ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 10ms (Views: 1.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb (Duration: 0.8ms | GC: 0.0ms)
+Completed 200 OK in 28ms (Views: 2.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/daisyui/lookbook/inspect/daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size" for 127.0.0.1 at 2025-11-28 00:25:55 -0800
+Processing by Lookbook::InspectorController#show as */*
+  Parameters: {"path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size"}
+Processing by ViewComponentsController#render_scenario_to_string as */*
+  Parameters: {"path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 8.8ms | GC: 0.9ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 25ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+  Rendering layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_preview.html.erb (Duration: 13.8ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_output.html.erb (Duration: 8.2ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_source.html.erb (Duration: 8.7ms | GC: 1.1ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_notes.html.erb (Duration: 3.7ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_params.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application (Duration: 196.9ms | GC: 5.9ms)
+  Rendered layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb (Duration: 198.2ms | GC: 5.9ms)
+Completed 200 OK in 233ms (Views: 200.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 6.8ms)
+
+
+Started GET "/daisyui/lookbook/preview/daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size?_display=%257B%257D&lookbook_timestamp=2025-11-28+00%3A25%3A56+-0800" for 127.0.0.1 at 2025-11-28 00:25:56 -0800
+Processing by Lookbook::PreviewsController#show as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:56 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size"}
+Processing by ViewComponentsController#render_scenario_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:56 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 4.4ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 11ms (Views: 1.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by ViewComponentsController#render_in_layout_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:56 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/with_size"}
+  Rendering layout layouts/component_preview.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/component_preview.html.erb (Duration: 1.5ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 7ms (Views: 2.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 29ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/daisyui/lookbook/inspect/daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default" for 127.0.0.1 at 2025-11-28 00:25:57 -0800
+Processing by Lookbook::InspectorController#show as */*
+  Parameters: {"path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default"}
+Processing by ViewComponentsController#render_scenario_to_string as */*
+  Parameters: {"path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 4.6ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 14ms (Views: 3.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.2ms)
+
+
+  Rendering layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_preview.html.erb (Duration: 13.2ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_output.html.erb (Duration: 7.9ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_source.html.erb (Duration: 7.2ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_notes.html.erb (Duration: 2.9ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/panels/_params.html.erb (Duration: 1.3ms | GC: 0.0ms)
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/inspector/show.html.erb within layouts/lookbook/application (Duration: 203.2ms | GC: 4.2ms)
+  Rendered layout /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/layouts/lookbook/application.html.erb (Duration: 204.4ms | GC: 4.2ms)
+Completed 200 OK in 228ms (Views: 206.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 5.5ms)
+
+
+Started GET "/daisyui/lookbook/preview/daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default?_display=%257B%257D&lookbook_timestamp=2025-11-28+00%3A25%3A57+-0800" for 127.0.0.1 at 2025-11-28 00:25:57 -0800
+Processing by Lookbook::PreviewsController#show as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:57 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default"}
+Processing by ViewComponentsController#render_scenario_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:57 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default"}
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/view_component-4.1.1/app/views/view_components/preview.html.erb (Duration: 5.2ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 11ms (Views: 1.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by ViewComponentsController#render_in_layout_to_string as HTML
+  Parameters: {"_display" => "%7B%7D", "lookbook_timestamp" => "2025-11-28 00:25:57 -0800", "path" => "daisyui_view_components/ui/navigation/breadcrumbs/breadcrumbs/default"}
+  Rendering layout layouts/component_preview.html.erb
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/group.html.erb within layouts/component_preview (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/component_preview.html.erb (Duration: 1.1ms | GC: 0.0ms)
+  Rendering html template
+  Rendered html template (Duration: 0.1ms | GC: 0.0ms)
+Completed 200 OK in 5ms (Views: 1.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  Rendering /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb
+  Rendered /home/helpotters/.rbenv/versions/3.4.7/lib/ruby/gems/3.4.0/gems/lookbook-2.3.13/app/views/lookbook/previews/show.html.erb (Duration: 0.2ms | GC: 0.0ms)
+Completed 200 OK in 25ms (Views: 2.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
