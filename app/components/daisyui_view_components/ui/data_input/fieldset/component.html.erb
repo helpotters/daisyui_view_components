@@ -1,0 +1,7 @@
+<fieldset class="<%= fieldset_classes %>"<%= " disabled" if disabled %>>
+  <% if legend.present? %>
+    <legend class="<%= legend_class_string %>"><%= legend %></legend>
+  <% end %>
+  <%= content %>
+</fieldset>
+
