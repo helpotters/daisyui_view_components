@@ -1,0 +1,9 @@
+<div class="<%= browser_classes %>">
+  <% if toolbar.present? %>
+    <div class="<%= toolbar_classes_string %>">
+      <%= toolbar %>
+    </div>
+  <% end %>
+  <%= content %>
+</div>
+
