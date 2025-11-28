@@ -1,0 +1,49 @@
+<div class="<%= chat_classes %>">
+  <% if render_image? %>
+    <div class="chat-image avatar">
+      <div class="w-10 rounded-full">
+        <% if image? %>
+          <%= image %>
+        <% elsif image_src.present? %>
+          <img src="<%= image_src %>" alt="<%= computed_image_alt %>" />
+        <% end %>
+      </div>
+    </div>
+  <% end %>
+
+  <% if render_header? %>
+    <div class="chat-header">
+      <% if header_content? %>
+        <%= header_content %>
+      <% else %>
+        <% if header.present? %><%= header %><% end %>
+        <% if time.present? %>
+          <time class="text-xs opacity-50"><%= time %></time>
+        <% end %>
+      <% end %>
+    </div>
+  <% end %>
+
+  <% if render_bubble? %>
+    <div class="<%= chat_bubble_classes %>">
+      <% if bubble? %>
+        <%= bubble %>
+      <% elsif message.present? %>
+        <%= message %>
+      <% else %>
+        <%= content %>
+      <% end %>
+    </div>
+  <% end %>
+
+  <% if render_footer? %>
+    <div class="chat-footer opacity-50">
+      <% if footer_content? %>
+        <%= footer_content %>
+      <% else %>
+        <%= footer %>
+      <% end %>
+    </div>
+  <% end %>
+</div>
+
