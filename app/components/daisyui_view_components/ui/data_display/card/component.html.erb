@@ -1,0 +1,32 @@
+<div class="<%= card_classes %>">
+  <% if render_figure? %>
+    <figure>
+      <% if figure? %>
+        <%= figure %>
+      <% elsif image_src.present? %>
+        <img src="<%= image_src %>" alt="<%= computed_image_alt %>" />
+      <% end %>
+    </figure>
+  <% end %>
+
+  <% if render_body? %>
+    <div class="<%= card_body_classes %>">
+      <% if title.present? %>
+        <h2 class="card-title"><%= title %></h2>
+      <% end %>
+
+      <% if body? %>
+        <%= body %>
+      <% elsif body_text.present? %>
+        <p><%= body_text %></p>
+      <% end %>
+
+      <% if actions? %>
+        <div class="<%= card_actions_classes %>">
+          <%= actions %>
+        </div>
+      <% end %>
+    </div>
+  <% end %>
+</div>
+
