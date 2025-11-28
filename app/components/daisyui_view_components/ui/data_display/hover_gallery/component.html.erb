@@ -1,0 +1,15 @@
+<%= content_tag(tag, class: hover_gallery_classes) do %>
+  <% if use_images_data? %>
+    <% normalized_images.each do |img| %>
+      <img src="<%= img[:src] %>" alt="<%= img[:alt] %>" />
+    <% end %>
+  <% else %>
+    <% images.each do |image| %>
+      <%= image %>
+    <% end %>
+    <% if content.present? %>
+      <%= content %>
+    <% end %>
+  <% end %>
+<% end %>
+
