@@ -1,0 +1,10 @@
+<div class="<%= code_classes %>">
+  <% if lines.any? %>
+    <% lines.each do |line| %>
+      <%= line %>
+    <% end %>
+  <% else %>
+    <%= content %>
+  <% end %>
+</div>
+
