@@ -1,3 +1,5 @@
+require "view_component"
+require "view_component-contrib"
 require "daisyui_view_components/version"
 require "daisyui_view_components/engine"
 

@@ -20,7 +20,7 @@ module Dummy
     config.action_text.attachment_tag_name = nil
 
     # ViewComponent configuration
-    config.view_component.preview_paths << Rails.root.join("../../app/components")
+    config.view_component.preview_paths = [Rails.root.join("../../app/components")]
     config.view_component.show_previews = true
   end
 end
