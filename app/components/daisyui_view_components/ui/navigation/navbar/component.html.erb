@@ -1,0 +1,19 @@
+<div class="<%= navbar_classes %>">
+  <% if start.present? %>
+    <div class="<%= start_classes_string %>">
+      <%= start %>
+    </div>
+  <% end %>
+  <% if center.present? %>
+    <div class="<%= center_classes_string %>">
+      <%= center %>
+    </div>
+  <% end %>
+  <% if end_section.present? %>
+    <div class="<%= end_classes_string %>">
+      <%= end_section %>
+    </div>
+  <% end %>
+  <%= content %>
+</div>
+
