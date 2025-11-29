@@ -1,0 +1,14 @@
+<% case actual_tag %>
+<% when :a %>
+  <%= content_tag(:a, href: href || "#", class: item_classes, disabled: disabled) do %>
+    <%= content %>
+  <% end %>
+<% when :input %>
+  <% input_attrs = { type: "radio", class: item_classes, disabled: disabled }.merge(options) %>
+  <%= helpers.tag :input, input_attrs %>
+<% else %>
+  <%= content_tag(:button, type: "button", class: item_classes, disabled: disabled) do %>
+    <%= content %>
+  <% end %>
+<% end %>
+
