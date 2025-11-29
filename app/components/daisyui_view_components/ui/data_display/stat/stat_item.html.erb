@@ -1,0 +1,38 @@
+<div class="<%= stat_classes %>">
+  <% if figure? %>
+    <div class="stat-figure">
+      <%= figure %>
+    </div>
+  <% end %>
+
+  <% if title? %>
+    <div class="stat-title">
+      <%= title %>
+    </div>
+  <% elsif title.present? %>
+    <div class="stat-title"><%= title %></div>
+  <% end %>
+
+  <% if value? %>
+    <div class="stat-value">
+      <%= value %>
+    </div>
+  <% elsif value.present? %>
+    <div class="stat-value"><%= value %></div>
+  <% end %>
+
+  <% if desc? %>
+    <div class="stat-desc">
+      <%= desc %>
+    </div>
+  <% elsif desc.present? %>
+    <div class="stat-desc"><%= desc %></div>
+  <% end %>
+
+  <% if actions? %>
+    <div class="stat-actions">
+      <%= actions %>
+    </div>
+  <% end %>
+</div>
+
