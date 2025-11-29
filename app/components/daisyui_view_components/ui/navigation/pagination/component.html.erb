@@ -1,0 +1,10 @@
+<div class="<%= pagination_classes %>">
+  <% items.each do |item| %>
+    <% if item.size.nil? && size.present? %>
+      <% item.instance_variable_set(:@parent_size, size) %>
+    <% end %>
+    <%= item %>
+  <% end %>
+  <%= content %>
+</div>
+
