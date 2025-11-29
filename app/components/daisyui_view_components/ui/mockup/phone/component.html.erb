@@ -1,0 +1,13 @@
+<div class="<%= phone_classes %>">
+  <div class="<%= camera_classes_string %>">
+    <%= camera if camera.present? %>
+  </div>
+  <div class="<%= display_classes_string %>">
+    <% if display.present? %>
+      <%= display %>
+    <% else %>
+      <%= content %>
+    <% end %>
+  </div>
+</div>
+
