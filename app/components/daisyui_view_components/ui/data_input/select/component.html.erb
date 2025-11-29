@@ -1,0 +1,7 @@
+<%= content_tag(:select, **select_attributes) do %>
+  <% options.each do |option| %>
+    <%= render option %>
+  <% end %>
+  <%= content %>
+<% end %>
+
