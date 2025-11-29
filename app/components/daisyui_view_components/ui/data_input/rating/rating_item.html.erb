@@ -1,0 +1,12 @@
+<% if read_only %>
+  <div class="<%= item_classes %>"<% if aria_label %> aria-label="<%= aria_label %>"<% end %><% if checked %> aria-current="true"<% end %>></div>
+<% else %>
+  <%= tag.input(
+    type: "radio",
+    name: name,
+    class: item_classes,
+    checked: checked ? "checked" : nil,
+    aria_label: aria_label
+  ) %>
+<% end %>
+

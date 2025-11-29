@@ -1,0 +1,13 @@
+<div class="<%= rating_classes %>">
+  <% if use_auto_items? %>
+    <% auto_items.each do |item| %>
+      <%= render item %>
+    <% end %>
+  <% else %>
+    <% items.each do |item| %>
+      <%= render item %>
+    <% end %>
+  <% end %>
+  <%= content %>
+</div>
+
