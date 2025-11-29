@@ -1,0 +1,31 @@
+<label class="<%= swap_classes %>">
+  <% if render_checkbox? %>
+    <%= tag.input(
+      type: "checkbox",
+      checked: checkbox_checked ? "checked" : nil,
+      name: checkbox_name,
+      id: checkbox_id
+    ) %>
+  <% end %>
+
+  <% if on? %>
+    <div class="swap-on">
+      <%= on %>
+    </div>
+  <% end %>
+
+  <% if off? %>
+    <div class="swap-off">
+      <%= off %>
+    </div>
+  <% end %>
+
+  <% if indeterminate? %>
+    <div class="swap-indeterminate">
+      <%= indeterminate %>
+    </div>
+  <% end %>
+
+  <%= content %>
+</label>
+
