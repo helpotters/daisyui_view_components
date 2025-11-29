@@ -1,0 +1,24 @@
+<div id="modal-wrapper-<%= id %>">
+  <% if show_open_button %>
+    <button class="btn btn-primary mb-4" onclick="document.getElementById('<%= id %>').showModal()">Open Modal</button>
+  <% end %>
+  <dialog id="<%= id %>" class="<%= modal_classes %>"<% if open %> open<% end %>>
+    <% if box.present? %>
+      <div class="<%= box_classes_string %>">
+        <%= box %>
+        <% if action.present? %>
+          <div class="<%= action_classes_string %>">
+            <%= action %>
+          </div>
+        <% end %>
+      </div>
+    <% else %>
+      <%= content %>
+    <% end %>
+    <% if backdrop.present? %>
+      <%= backdrop %>
+    <% end %>
+  </dialog>
+</div>
+
+
