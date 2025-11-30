@@ -1,0 +1,9 @@
+<div <%= tag.attributes(**tooltip_attributes) %>>
+  <% if tooltip_content %>
+    <div class="tooltip-content">
+      <%= tooltip_content %>
+    </div>
+  <% end %>
+  <%= content %>
+</div>
+
