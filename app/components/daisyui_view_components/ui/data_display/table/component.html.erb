@@ -1,0 +1,21 @@
+<div class="<%= wrapper_classes_string %>">
+  <table class="<%= table_classes %>">
+    <% if thead? %>
+      <thead>
+        <%= thead %>
+      </thead>
+    <% end %>
+    <% if tbody? %>
+      <tbody>
+        <%= tbody %>
+      </tbody>
+    <% end %>
+    <% if tfoot? %>
+      <tfoot>
+        <%= tfoot %>
+      </tfoot>
+    <% end %>
+    <%= content %>
+  </table>
+</div>
+
