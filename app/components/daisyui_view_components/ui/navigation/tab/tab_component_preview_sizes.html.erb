@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <div>
+    <p class="text-sm font-semibold mb-2">Extra Small (xs)</p>
+    <%= render DaisyuiViewComponents::Ui::Navigation::Tab::Component.new(size: :xs) do |tabs| %>
+      <% tabs.with_item(href: "#") { "Tab 1" } %>
+      <% tabs.with_item(href: "#", active: true) { "Tab 2" } %>
+    <% end %>
+  </div>
+  <div>
+    <p class="text-sm font-semibold mb-2">Small (sm)</p>
+    <%= render DaisyuiViewComponents::Ui::Navigation::Tab::Component.new(size: :sm) do |tabs| %>
+      <% tabs.with_item(href: "#") { "Tab 1" } %>
+      <% tabs.with_item(href: "#", active: true) { "Tab 2" } %>
+    <% end %>
+  </div>
+  <div>
+    <p class="text-sm font-semibold mb-2">Medium (md) - Default</p>
+    <%= render DaisyuiViewComponents::Ui::Navigation::Tab::Component.new(size: :md) do |tabs| %>
+      <% tabs.with_item(href: "#") { "Tab 1" } %>
+      <% tabs.with_item(href: "#", active: true) { "Tab 2" } %>
+    <% end %>
+  </div>
+  <div>
+    <p class="text-sm font-semibold mb-2">Large (lg)</p>
+    <%= render DaisyuiViewComponents::Ui::Navigation::Tab::Component.new(size: :lg) do |tabs| %>
+      <% tabs.with_item(href: "#") { "Tab 1" } %>
+      <% tabs.with_item(href: "#", active: true) { "Tab 2" } %>
+    <% end %>
+  </div>
+  <div>
+    <p class="text-sm font-semibold mb-2">Extra Large (xl)</p>
+    <%= render DaisyuiViewComponents::Ui::Navigation::Tab::Component.new(size: :xl) do |tabs| %>
+      <% tabs.with_item(href: "#") { "Tab 1" } %>
+      <% tabs.with_item(href: "#", active: true) { "Tab 2" } %>
+    <% end %>
+  </div>
+</div>

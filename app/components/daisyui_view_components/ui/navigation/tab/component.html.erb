@@ -1,0 +1,58 @@
+<div role="tablist" class="<%= tabs_classes %>" data-controller="daisyui--tab">
+  <% if use_radio? %>
+    <% items.each do |item| %>
+      <% content_block = item.instance_variable_get(:@__vc_content_block) %>
+      <% item_content = content_block ? content_block.call : (item.content rescue nil) %>
+      <input
+        type="radio"
+        name="<%= name %>"
+        class="<%= item.tab_classes %> z-1"
+        <% if item.tab_style %>style="<%= item.tab_style %>"<% end %>
+        aria-label="<%= item.label || item_content || 'Tab' %>"
+        <% if item.active %>checked="checked"<% end %>
+        <% if item.disabled %>disabled<% end %>
+      />
+      <% if item_content %>
+        <%= item_content %>
+      <% end %>
+    <% end %>
+  <% else %>
+    <% items.each do |item| %>
+      <% component = item.instance_variable_get(:@__vc_component_instance) %>
+      <% content_block = item.instance_variable_get(:@__vc_content_block) %>
+      <% item_content = content_block ? content_block.call : item.content %>
+      <% if component %>
+        <% if component.href %>
+          <a
+            role="tab"
+            href="<%= component.href %>"
+            class="<%= component.tab_classes %>"
+            <% if component.tab_style %>style="<%= component.tab_style %>"<% end %>
+            <% if component.disabled %>aria-disabled="true" tabindex="-1"<% end %>
+            data-daisyui--tab-target="tab"
+            data-action="click->daisyui--tab#select"
+            aria-selected="<%= component.active ? 'true' : 'false' %>"
+          >
+            <%= item_content %>
+          </a>
+        <% else %>
+          <button
+            role="tab"
+            type="button"
+            class="<%= component.tab_classes %>"
+            <% if component.tab_style %>style="<%= component.tab_style %>"<% end %>
+            <% if component.disabled %>disabled<% end %>
+            data-daisyui--tab-target="tab"
+            data-action="click->daisyui--tab#select"
+            aria-selected="<%= component.active ? 'true' : 'false' %>"
+          >
+            <%= item_content %>
+          </button>
+        <% end %>
+      <% else %>
+        <%= render item %>
+      <% end %>
+    <% end %>
+  <% end %>
+  <%= content %>
+</div>

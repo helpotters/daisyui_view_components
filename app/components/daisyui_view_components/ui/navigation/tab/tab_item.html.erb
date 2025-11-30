@@ -1,0 +1,21 @@
+<% if href %>
+  <a
+    role="tab"
+    href="<%= href %>"
+    class="<%= tab_classes %>"
+    <% if tab_style %>style="<%= tab_style %>"<% end %>
+    <% if disabled %>aria-disabled="true" tabindex="-1"<% end %>
+  >
+    <%= content %>
+  </a>
+<% else %>
+  <button
+    role="tab"
+    type="button"
+    class="<%= tab_classes %>"
+    <% if tab_style %>style="<%= tab_style %>"<% end %>
+    <% if disabled %>disabled<% end %>
+  >
+    <%= content %>
+  </button>
+<% end %>

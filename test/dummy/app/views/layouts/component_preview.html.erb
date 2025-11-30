@@ -7,6 +7,53 @@
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <script type="module" src="https://unpkg.com/cally"></script>
+  <script>
+    // DaisyUI Tab Controller - handles tab switching
+    (function() {
+      'use strict';
+      function initTabs() {
+        document.querySelectorAll('[role="tablist"][data-controller="daisyui--tab"]').forEach(function(tablist) {
+          const tabs = tablist.querySelectorAll('[role="tab"][data-daisyui--tab-target="tab"]');
+          if (tabs.length === 0) return;
+          tabs.forEach(function(tab) {
+            if (!tab.classList.contains('tab-active')) {
+              tab.setAttribute('aria-selected', 'false');
+            }
+          });
+          tabs.forEach(function(tab) {
+            // Remove existing listeners to avoid duplicates
+            const newTab = tab.cloneNode(true);
+            tab.parentNode.replaceChild(newTab, tab);
+            newTab.addEventListener('click', function(event) {
+              if (this.hasAttribute('disabled') || this.hasAttribute('aria-disabled')) return;
+              if (this.tagName === 'A') event.preventDefault();
+              const allTabs = tablist.querySelectorAll('[role="tab"][data-daisyui--tab-target="tab"]');
+              allTabs.forEach(function(t) {
+                t.classList.remove('tab-active');
+                t.setAttribute('aria-selected', 'false');
+              });
+              this.classList.add('tab-active');
+              this.setAttribute('aria-selected', 'true');
+            });
+          });
+        });
+      }
+      function setupTabs() {
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', initTabs);
+        } else {
+          initTabs();
+        }
+        // Use setTimeout to ensure body exists
+        setTimeout(function() {
+          if (typeof MutationObserver !== 'undefined' && document.body) {
+            new MutationObserver(function() { initTabs(); }).observe(document.body, { childList: true, subtree: true });
+          }
+        }, 0);
+      }
+      setupTabs();
+    })();
+  </script>
 </head>
 <body class="p-4">
   <%= yield %>
