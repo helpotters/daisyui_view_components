@@ -1,0 +1,10 @@
+<span class="<%= text_rotate_classes %>">
+  <span>
+    <% items.each do |item| %>
+      <% content_block = item.instance_variable_get(:@__vc_content_block) %>
+      <% item_content = content_block ? content_block.call : item.content %>
+      <span><%= item_content %></span>
+    <% end %>
+  </span>
+</span>
+
