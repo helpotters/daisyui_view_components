@@ -44,6 +44,8 @@ module DaisyuiViewComponents
         #
         # @see https://daisyui.com/components/textarea/ DaisyUI Textarea Documentation
         class Component < ApplicationComponent
+          include Validator
+
           # @!attribute [r] name
           #   @return [String, nil] The name attribute for the textarea.
           option :name, default: proc { nil }
@@ -126,6 +128,7 @@ module DaisyuiViewComponents
             classes << "textarea-ghost" if ghost
             classes << "textarea-#{color}" if color
             classes << "textarea-#{size}" if size
+            add_validator_class(classes)
             classes << css_classes unless css_classes.empty?
             classes.compact.join(" ")
           end

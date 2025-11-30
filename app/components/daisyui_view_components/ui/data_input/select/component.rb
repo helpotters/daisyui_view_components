@@ -46,6 +46,8 @@ module DaisyuiViewComponents
         #
         # @see https://daisyui.com/components/select/ DaisyUI Select Documentation
         class Component < ApplicationComponent
+          include Validator
+
           # Slot for select options
           renders_many :options, lambda { |content: "", value: nil, disabled: false, selected: false, css_classes: "", **options|
             SelectOption.new(
@@ -125,6 +127,7 @@ module DaisyuiViewComponents
             classes << "select-#{size}" if size
             classes << "select-#{color}" if color
             classes << "appearance-none" if appearance_none
+            add_validator_class(classes)
             classes << css_classes unless css_classes.empty?
             classes.compact.join(" ")
           end

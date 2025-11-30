@@ -28,6 +28,8 @@ module DaisyuiViewComponents
         #
         # @see https://daisyui.com/components/input/ DaisyUI Input Documentation
         class Component < ApplicationComponent
+          include Validator
+
           # @!attribute [r] type
           #   @return [String] Input type (text, email, password, search, tel, url, etc.).
           option :type, default: proc { "text" }
@@ -80,10 +82,6 @@ module DaisyuiViewComponents
           #   @return [Boolean] Whether to use bordered style.
           option :bordered, default: proc { false }
 
-          # @!attribute [r] validator
-          #   @return [Boolean] Whether to use validator styling.
-          option :validator, default: proc { false }
-
           # @!attribute [r] css_classes
           #   @return [String] Additional CSS classes for the input or wrapper.
           option :css_classes, default: proc { "" }
@@ -132,7 +130,7 @@ module DaisyuiViewComponents
             classes << "input-#{color}" if color
             classes << "input-#{size}" if size
             classes << "input-bordered" if bordered
-            classes << "validator" if validator
+            add_validator_class(classes)
             classes << css_classes unless css_classes.empty?
             classes.compact.join(" ")
           end
