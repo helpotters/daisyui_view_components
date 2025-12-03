@@ -1,2 +1,7 @@
-<%= content_tag(:option, content.presence || content, **option_attributes) %>
+<% 
+  # Get block content if available, otherwise use content option
+  block_content = instance_variable_get(:@__vc_content_block)
+  option_text = block_content ? block_content.call : (content.presence || content)
+%>
+<%= content_tag(:option, option_text, **option_attributes) %>
 
