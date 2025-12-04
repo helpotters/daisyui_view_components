@@ -1,5 +1,15 @@
 <%= content_tag(:select, **select_attributes) do %>
   <% options.each do |option| %>
+    <% 
+      # Extract block content from slot wrapper if available
+      content_block = option.instance_variable_get(:@__vc_content_block)
+      if content_block
+        # Store block content on the component instance so it can be accessed in the template
+        # Convert to string to ensure proper rendering
+        block_content = content_block.call
+        option.instance_variable_set(:@_block_content, block_content.to_s)
+      end
+    %>
     <%= render option %>
   <% end %>
   <%= content %>
