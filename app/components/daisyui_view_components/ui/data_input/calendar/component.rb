@@ -157,25 +157,12 @@ module DaisyuiViewComponents
             attrs[:min] = min if min
             attrs[:max] = max if max
             attrs[:locale] = locale if locale
-            attrs[:firstDayOfWeek] = first_day_of_week if first_day_of_week
-            attrs[:showOutsideDays] = "" if show_outside_days
-            attrs[:readonly] = "" if readonly
-            attrs[:disabled] = "" if disabled
+            attrs[:"first-day-of-week"] = first_day_of_week if first_day_of_week
+            attrs[:"show-outside-days"] = true if show_outside_days
+            attrs[:readonly] = true if readonly
+            attrs[:disabled] = true if disabled
+            attrs[:name] = name if name
             attrs.merge(html_options)
-          end
-
-          # Builds attribute string for the calendar-date element.
-          #
-          # @return [String] HTML attribute string
-          # @api private
-          def calendar_attributes_string
-            calendar_attributes.map do |key, val|
-              if val == ""
-                key.to_s.gsub("_", "-")
-              elsif val
-                "#{key.to_s.gsub('_', '-')}=\"#{ERB::Util.html_escape(val)}\""
-              end
-            end.compact.join(" ")
           end
 
           # Builds HTML attributes for the picker button.
@@ -210,7 +197,7 @@ module DaisyuiViewComponents
           # @return [String] JavaScript expression for updating button text
           # @api private
           def picker_onchange_handler
-            "document.getElementById('#{calendar_id}').innerText = this.value"
+            "document.getElementById('#{ERB::Util.html_escape(calendar_id)}').innerText = this.value"
           end
 
           # Generates the SVG for the previous month navigation arrow.

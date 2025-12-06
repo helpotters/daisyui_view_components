@@ -1,16 +1,21 @@
 <%= content_tag(:select, **select_attributes) do %>
   <% options.each do |option| %>
     <% 
-      # Extract block content from slot wrapper if available
+      # Get the component instance from the slot wrapper
+      component = option.instance_variable_get(:@__vc_component_instance) || option
+      
+      # Extract block content from slot wrapper if available, otherwise use content option
       content_block = option.instance_variable_get(:@__vc_content_block)
-      if content_block
-        # Store block content on the component instance so it can be accessed in the template
-        # Convert to string to ensure proper rendering
-        block_content = content_block.call
-        option.instance_variable_set(:@_block_content, block_content.to_s)
-      end
+      option_text = content_block ? content_block.call.to_s : (component.content.presence || component.content || "")
+      
+      # Get option attributes from the component instance
+      option_attrs = {}
+      option_attrs[:value] = component.value if component.value
+      option_attrs[:disabled] = "disabled" if component.disabled
+      option_attrs[:selected] = "selected" if component.selected
+      option_attrs[:class] = component.css_classes unless component.css_classes.empty?
     %>
-    <%= render option %>
+    <%= content_tag(:option, option_text, **option_attrs) %>
   <% end %>
   <%= content %>
 <% end %>

@@ -1,18 +1,7 @@
 <% 
-  # Get block content if available, otherwise use content option
-  # First check if we set it from the parent (from slot wrapper)
-  option_text = instance_variable_get(:@_block_content)
-  # If not, try to get it from the component's content block
-  if option_text.nil?
-    block_content = instance_variable_get(:@__vc_content_block)
-    if block_content
-      option_text = block_content.call.to_s
-    else
-      option_text = content.presence || content || ""
-    end
-  end
-  # Ensure we have a string
-  option_text = option_text.to_s
+  # This template is no longer used - options are rendered inline in component.html.erb
+  # Keeping for backward compatibility, but the main rendering happens in the parent template
+  option_text = content.presence || content || ""
 %>
 <%= content_tag(:option, option_text, **option_attributes) %>
 

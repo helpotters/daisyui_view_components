@@ -49,6 +49,7 @@ module DaisyuiViewComponents
           include Validator
 
           # Slot for select options
+          # Block content is handled in the template, so content: parameter is optional
           renders_many :options, lambda { |content: "", value: nil, disabled: false, selected: false, css_classes: "", **options|
             SelectOption.new(
               content: content,

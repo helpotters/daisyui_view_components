@@ -4,7 +4,8 @@
     <%= picker_display_text %>
   </button>
   <div <%= tag.attributes(popover_attributes) %>>
-    <calendar-date <%= calendar_attributes_string %> onchange="<%= picker_onchange_handler %>">
+    <% calendar_attrs = calendar_attributes.merge(onchange: picker_onchange_handler) %>
+    <calendar-date <%= tag.attributes(calendar_attrs) %>>
       <%= previous_arrow_svg %>
       <%= next_arrow_svg %>
       <%= calendar_months_markup %>
@@ -12,7 +13,7 @@
   </div>
 <% else %>
   <%# Inline calendar mode %>
-  <calendar-date <%= calendar_attributes_string %>>
+  <calendar-date <%= tag.attributes(calendar_attributes) %>>
     <%= previous_arrow_svg %>
     <%= next_arrow_svg %>
     <%= calendar_months_markup %>
