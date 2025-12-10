@@ -6,13 +6,13 @@ module DaisyuiViewComponents
       module Calendar
         class CalendarComponentPreview < ViewComponent::Preview
           # @label Default
-          # @notes Basic calendar with default settings
+          # @note Basic calendar with default settings
           def default
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new)
           end
 
           # @label With Initial Value
-          # @notes Calendar with a pre-selected date
+          # @note Calendar with a pre-selected date
           def with_value
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               value: "2024-12-25"
@@ -20,7 +20,7 @@ module DaisyuiViewComponents
           end
 
           # @label Date Range Constraints
-          # @notes Calendar with min and max date limits
+          # @note Calendar with min and max date limits
           def with_constraints
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               min: "2024-01-01",
@@ -30,7 +30,7 @@ module DaisyuiViewComponents
           end
 
           # @label Date Picker Dropdown
-          # @notes Calendar as a dropdown date picker
+          # @note Calendar as a dropdown date picker
           def picker
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               picker: true,
@@ -39,7 +39,7 @@ module DaisyuiViewComponents
           end
 
           # @label Date Picker with Value
-          # @notes Date picker with a pre-selected date
+          # @note Date picker with a pre-selected date
           def picker_with_value
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               picker: true,
@@ -49,7 +49,7 @@ module DaisyuiViewComponents
           end
 
           # @label Two Months
-          # @notes Calendar showing two months side by side
+          # @note Calendar showing two months side by side
           def two_months
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               months: 2
@@ -57,7 +57,7 @@ module DaisyuiViewComponents
           end
 
           # @label Three Months
-          # @notes Calendar showing three months
+          # @note Calendar showing three months
           def three_months
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               months: 3
@@ -65,7 +65,7 @@ module DaisyuiViewComponents
           end
 
           # @label Show Outside Days
-          # @notes Calendar showing days from adjacent months
+          # @note Calendar showing days from adjacent months
           def with_outside_days
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               show_outside_days: true
@@ -73,7 +73,7 @@ module DaisyuiViewComponents
           end
 
           # @label Monday First
-          # @notes Calendar with Monday as the first day of the week
+          # @note Calendar with Monday as the first day of the week
           def monday_first
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               first_day_of_week: 1
@@ -81,7 +81,7 @@ module DaisyuiViewComponents
           end
 
           # @label German Locale
-          # @notes Calendar with German locale formatting
+          # @note Calendar with German locale formatting
           def german_locale
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               locale: "de-DE",
@@ -90,7 +90,7 @@ module DaisyuiViewComponents
           end
 
           # @label Japanese Locale
-          # @notes Calendar with Japanese locale formatting
+          # @note Calendar with Japanese locale formatting
           def japanese_locale
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               locale: "ja-JP"
@@ -98,7 +98,7 @@ module DaisyuiViewComponents
           end
 
           # @label Readonly
-          # @notes Calendar in read-only mode
+          # @note Calendar in read-only mode
           def readonly
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               value: "2024-11-28",
@@ -107,7 +107,7 @@ module DaisyuiViewComponents
           end
 
           # @label Disabled
-          # @notes Calendar in disabled state
+          # @note Calendar in disabled state
           def disabled
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               value: "2024-11-28",
@@ -116,7 +116,7 @@ module DaisyuiViewComponents
           end
 
           # @label Disabled Picker
-          # @notes Date picker in disabled state
+          # @note Date picker in disabled state
           def disabled_picker
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               picker: true,
@@ -126,7 +126,7 @@ module DaisyuiViewComponents
           end
 
           # @label Custom Styling
-          # @notes Calendar with custom CSS classes
+          # @note Calendar with custom CSS classes
           def custom_styling
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               css_classes: "shadow-xl border-primary"
@@ -134,7 +134,7 @@ module DaisyuiViewComponents
           end
 
           # @label Full Featured Picker
-          # @notes Date picker with all common options
+          # @note Date picker with all common options
           def full_featured_picker
             render(DaisyuiViewComponents::Ui::DataInput::Calendar::Component.new(
               picker: true,

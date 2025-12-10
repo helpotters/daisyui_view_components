@@ -28,4 +28,5 @@ Gem::Specification.new do |spec|
   spec.add_dependency "dry-initializer"
 
   spec.add_development_dependency "lookbook"
+  spec.add_development_dependency "benchmark"
 end
